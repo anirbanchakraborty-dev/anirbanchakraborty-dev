@@ -49,8 +49,8 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 <p align="center">
 <a href="https://dranirbanchakraborty.com/learn/computer-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-pipeline-dark.svg"><img alt="Computer Architecture, 66 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-pipeline-light.svg" width="19%"></picture></a>
 <a href="https://dranirbanchakraborty.com/learn/hardware-interview-prep"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-timing-dark.svg"><img alt="The Hardware Interview, 36 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-timing-light.svg" width="19%"></picture></a>
-<a href="https://dranirbanchakraborty.com/learn/post-quantum-cryptography"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-lattice-dark.svg"><img alt="Post-Quantum Cryptography from First Principles, 77 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-lattice-light.svg" width="19%"></picture></a>
-<a href="https://dranirbanchakraborty.com/learn/error-correction-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-dark.svg"><img alt="Error Correction Coding, 48 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-light.svg" width="19%"></picture></a>
+<a href="https://dranirbanchakraborty.com/learn/post-quantum-cryptography"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-lattice-dark.svg"><img alt="Post-Quantum Cryptography from First Principles, 88 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-lattice-light.svg" width="19%"></picture></a>
+<a href="https://dranirbanchakraborty.com/learn/error-correction-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-dark.svg"><img alt="Error Correction Coding, 51 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-light.svg" width="19%"></picture></a>
 <a href="https://dranirbanchakraborty.com/photography/z6iii"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-aperture-dark.svg"><img alt="The Nikon Z6III Guide, 65 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-aperture-light.svg" width="19%"></picture></a>
 </p>
 <!-- books:end -->
@@ -58,12 +58,12 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 ### Latest from the site
 
 <!-- feed:start -->
-- [Case Study: Finite Fields in Silicon](https://dranirbanchakraborty.com/learn/error-correction-coding/case-study-finite-fields-in-silicon) · Error Correction Coding · 16 Dec 2026
+- [Lab: Area and Delay of GF Multipliers](https://dranirbanchakraborty.com/learn/error-correction-coding/lab-area-and-delay-of-gf-multipliers) · Error Correction Coding · 23 Dec 2026
+- [Chapter 8: SLH-DSA](https://dranirbanchakraborty.com/learn/post-quantum-cryptography/slh-dsa) · Post-Quantum Cryptography from First Principles · 23 Dec 2026
 - [Clock Generation, Distribution, Reset, and Domain Crossing](https://dranirbanchakraborty.com/learn/hardware-interview-prep/clocking-reset-and-domain-crossing) · The Hardware Interview · 10 Nov 2026
 - [Introduction to Pipelining](https://dranirbanchakraborty.com/learn/computer-architecture/introduction-to-pipelining) · Computer Architecture · 10 Nov 2026
 - [ACH-NEOVIM: My Neovim Configuration for macOS](https://dranirbanchakraborty.com/blog/ach-neovim) · Blog · 12 Oct 2026
 - [Wildlife with a Long Telephoto](https://dranirbanchakraborty.com/photography/z6iii/recipe-wildlife) · The Nikon Z6III Guide · 5 Oct 2026
-- [Start Here](https://dranirbanchakraborty.com/learn/post-quantum-cryptography/before-you-start) · Post-Quantum Cryptography from First Principles · 25 Aug 2026
 <!-- feed:end -->
 
 ### Activity
@@ -71,7 +71,7 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 <!-- activity:start -->
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/stats-dark.svg"><img alt="GitHub activity over the last 12 months: contributions, commits, pull requests, issues, repositories and stars." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/stats-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-dark.svg"><img alt="Share of code by language across public repositories: Python 41%, MATLAB 27%, Lua 16%, Rust 9%, Shell 4%, SystemVerilog 1%, Other 2%." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-dark.svg"><img alt="Share of code by language across public repositories: Python 41%, MATLAB 27%, Lua 16%, Rust 8%, Shell 4%, SystemVerilog 1%, Other 2%." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-light.svg" width="49%"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/activity-dark.svg"><img alt="Area chart of contributions per week over the last year, with the peak week labelled and streak figures beneath." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/activity-light.svg" width="100%"></picture>
