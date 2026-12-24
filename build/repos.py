@@ -1016,7 +1016,51 @@ def motif_steps(cv: B.Canvas, spec, files) -> str:
     return f'The panel shows the {spec.get("panel_title", "method")} in {len(steps)} steps: ' + "; ".join(f"{t}, {n}" for t, n in steps) + "."
 
 
-MOTIFS = {"staff": motif_staff, "tree": motif_tree, "editor": motif_editor, "brew": motif_brew,
+def motif_waves(cv: B.Canvas, spec, files) -> str:
+    """A counter's clock, reset and count, worked out from the width its file declares."""
+    c = cv.c
+    path = spec["files"][0]
+    sv = files[path]
+    m = re.search(r"output\s+logic\s*\[(\d+):0\]\s*count", sv)
+    need(m, f'{spec["name"]}: {path} no longer declares count')
+    need("if (rst) count <=" in sv and "count <= count + " in sv, f'{spec["name"]}: {path} is no longer a counter with a reset')
+    bits = int(m.group(1)) + 1
+    counts = [None]                            # nothing is known before the first edge
+    for edge in range(spec["edges"]):
+        counts.append(0 if edge == 0 else (counts[-1] + 1) % 2 ** bits)
+    panel(cv, path.rsplit("/", 1)[-1], f"{bits} bits")
+    x0, x1 = PX + 66, PX + PW - 16
+    step = (x1 - x0) / len(counts)
+    rows = {"clk": PY + 58, "rst": PY + 98, "count": PY + 138}
+    for name, y in rows.items():
+        cv.put(PX + 18, y + 17, name, 11.5, "PM", 500, "text2")
+    for k in range(1, len(counts)):
+        x = x0 + k * step
+        cv.add(f'<line x1="{x:.1f}" y1="{PY + 48}" x2="{x:.1f}" y2="{PY + 172}" stroke="{c["line"]}" stroke-dasharray="2 4"/>')
+    hi, lo = rows["clk"], rows["clk"] + 22
+    d = f"M{x0:.1f},{hi}"
+    for k in range(len(counts)):
+        x = x0 + k * step
+        d += (f" V{hi}" if k else "") + f" H{x + step / 2:.1f} V{lo} H{x + step:.1f}"
+    cv.add(f'<path d="{d}" fill="none" stroke="{c["cyan"]}" stroke-width="1.6"/>')
+    hi, lo = rows["rst"], rows["rst"] + 22
+    cv.add(f'<path d="M{x0:.1f},{hi} H{x0 + 1.5 * step:.1f} V{lo} H{x1:.1f}" fill="none" stroke="{c["orange"]}" stroke-width="1.6"/>')
+    y = rows["count"]
+    for k, val in enumerate(counts):
+        a, b = x0 + k * step, x0 + (k + 1) * step
+        col = c["red"] if val is None else c["border"]
+        cv.add(f'<path d="M{a:.1f},{y + 13} L{a + 4:.1f},{y} H{b - 4:.1f} L{b:.1f},{y + 13} L{b - 4:.1f},{y + 26} H{a + 4:.1f} Z" '
+               f'fill="{c["bg2"]}" fill-opacity="0.7" stroke="{col}" stroke-width="1.3"/>')
+        cv.put((a + b) / 2, y + 17.5, "x" if val is None else str(val), 12.5, "PM", 600, "red" if val is None else "text", "middle")
+    cv.add(f'<g class="wv"><path d="M{x0:.1f},{PY + 44} V{PY + 176}" stroke="{c["violet"]}" stroke-width="1.6"/></g>')
+    stepper(cv, "wv", [(k * step, 0) for k in range(len(counts))], len(counts) * 0.9)
+    cv.put(PX + 18, PY + 194, "x is unknown until the reset acts", 10.5, "PM", 400, "text3")
+    run = ", ".join(str(v) for v in counts[1:])
+    return (f"The panel shows the waveforms of the {bits}-bit counter in {path.rsplit('/', 1)[-1]}: its count is unknown "
+            f"until a clock edge finds rst at 1, and then runs {run}.")
+
+
+MOTIFS = {"waves": motif_waves, "staff": motif_staff,"tree": motif_tree, "editor": motif_editor, "brew": motif_brew,
           "parity": motif_parity, "setup": motif_setup, "lfsr": motif_lfsr, "polys": motif_polys,
           "binary": motif_binary, "markdown": motif_markdown, "devices": motif_devices,
           "browser": motif_browser, "folders": motif_folders, "steps": motif_steps}

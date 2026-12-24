@@ -44,6 +44,15 @@
       "charts": []
     },
     {
+      "name": "rtl-book-lab",
+      "display": "rtl-book-lab",
+      "eyebrow": "BOOK COMPANION CODE",
+      "motif": "waves",
+      "edges": 8,
+      "files": ["hdl/sv/reset-and-x/counter3.sv"],
+      "charts": []
+    },
+    {
       "name": "Post-Mac-Setup",
       "display": "Post-Mac-Setup",
       "eyebrow": "MACOS BOOTSTRAP",
