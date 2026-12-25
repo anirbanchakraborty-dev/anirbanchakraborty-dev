@@ -50,7 +50,7 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 <a href="https://dranirbanchakraborty.com/learn/computer-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-pipeline-dark.svg"><img alt="Computer Architecture, 66 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-pipeline-light.svg" width="19%"></picture></a>
 <a href="https://dranirbanchakraborty.com/learn/hardware-interview-prep"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-timing-dark.svg"><img alt="The Hardware Interview, 36 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-timing-light.svg" width="19%"></picture></a>
 <a href="https://dranirbanchakraborty.com/learn/post-quantum-cryptography"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-lattice-dark.svg"><img alt="Post-Quantum Cryptography from First Principles, 88 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-lattice-light.svg" width="19%"></picture></a>
-<a href="https://dranirbanchakraborty.com/learn/error-correction-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-dark.svg"><img alt="Error Correction Coding, 97 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-light.svg" width="19%"></picture></a>
+<a href="https://dranirbanchakraborty.com/learn/error-correction-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-dark.svg"><img alt="Error Correction Coding, 98 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-parity-light.svg" width="19%"></picture></a>
 <a href="https://dranirbanchakraborty.com/photography/z6iii"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-aperture-dark.svg"><img alt="The Nikon Z6III Guide, 65 chapters" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/book-aperture-light.svg" width="19%"></picture></a>
 </p>
 <!-- books:end -->
@@ -60,10 +60,10 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 <!-- feed:start -->
 - [Case Study: Viterbi in Standards and Read Channels](https://dranirbanchakraborty.com/learn/error-correction-coding/case-study-viterbi-in-standards-and-read-channels) · Error Correction Coding · 25 Dec 2026
 - [Finite State Machines](https://dranirbanchakraborty.com/learn/rtl-design-and-verification/finite-state-machines) · RTL Design and Verification · 24 Dec 2026
+- [What Programming Is](https://dranirbanchakraborty.com/learn/programming-in-python/what-programming-is) · Programming in Python · 24 Dec 2026
 - [Chapter 8: SLH-DSA](https://dranirbanchakraborty.com/learn/post-quantum-cryptography/slh-dsa) · Post-Quantum Cryptography from First Principles · 23 Dec 2026
 - [Clock Generation, Distribution, Reset, and Domain Crossing](https://dranirbanchakraborty.com/learn/hardware-interview-prep/clocking-reset-and-domain-crossing) · The Hardware Interview · 10 Nov 2026
 - [Introduction to Pipelining](https://dranirbanchakraborty.com/learn/computer-architecture/introduction-to-pipelining) · Computer Architecture · 10 Nov 2026
-- [ACH-NEOVIM: My Neovim Configuration for macOS](https://dranirbanchakraborty.com/blog/ach-neovim) · Blog · 12 Oct 2026
 <!-- feed:end -->
 
 ### Activity
