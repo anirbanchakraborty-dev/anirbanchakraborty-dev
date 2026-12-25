@@ -1060,7 +1060,36 @@ def motif_waves(cv: B.Canvas, spec, files) -> str:
             f"until a clock edge finds rst at 1, and then runs {run}.")
 
 
-MOTIFS = {"waves": motif_waves, "staff": motif_staff,"tree": motif_tree, "editor": motif_editor, "brew": motif_brew,
+def motif_trace(cv: B.Canvas, spec, files) -> str:
+    """A run of the paper computer, one row a step, read from the output its lab saved."""
+    c = cv.c
+    path = spec["files"][0]
+    header = ["Step", "Marker", "Instruction", "Working box", "What happens"]
+    rows = md_table(files[path], header, path)
+    need(2 <= len(rows) <= 5, f'{spec["name"]}: the trace needs two to five steps')
+    panel(cv, "the paper computer", "add.paper")
+    cols = [PX + 20, PX + 62, PX + 160, PX + PW - 20]
+    for x, name, anchor in zip(cols, ["step", "instruction", "working box", "what happens"], ["start", "start", "start", "end"]):
+        cv.put(x, PY + 52, name, 10, "PS", 400, "text3", anchor)
+    lh = min(30, (PH - 76) / len(rows))
+    y0 = PY + 62
+    for k, (step, _, instruction, box, happens) in enumerate(rows):
+        y = y0 + k * lh + lh / 2 + 4
+        cv.put(cols[0], y, step, 11, "PM", 400, "text3")
+        cv.put(cols[1], y, instruction, 12, "PM", 600, "cyan")
+        cv.put(cols[2], y, box, 12, "PM", 500, "text")
+        cv.put(cols[3], y, happens, 10.5, "PS", 400, "text2", "end")
+        need(cols[1] + B.width(instruction, 12, "PM", 600) + 8 < cols[2], f'{spec["name"]}: "{instruction}" is too wide')
+        need(cols[2] + B.width(box, 12, "PM", 500) + 8 < cols[3] - B.width(happens, 10.5, "PS", 400),
+             f'{spec["name"]}: "{happens}" is too wide')
+    cv.add(f'<rect class="sm" x="{PX + 12}" y="{y0:.1f}" width="{PW - 24}" height="{lh:.1f}" rx="6" fill="none" '
+           f'stroke="{c["cyan"]}" stroke-width="1.6"/>')
+    stepper(cv, "sm", [(0, k * lh) for k in range(len(rows))], len(rows) * 1.2)
+    return ("The panel follows a program on the paper computer, step by step: "
+            + "; ".join(f"{i}, working box {b}" + (f", {h}" if h else "") for _, _, i, b, h in rows) + ".")
+
+
+MOTIFS = {"trace": motif_trace, "waves": motif_waves, "staff": motif_staff,"tree": motif_tree, "editor": motif_editor, "brew": motif_brew,
           "parity": motif_parity, "setup": motif_setup, "lfsr": motif_lfsr, "polys": motif_polys,
           "binary": motif_binary, "markdown": motif_markdown, "devices": motif_devices,
           "browser": motif_browser, "folders": motif_folders, "steps": motif_steps}

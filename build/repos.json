@@ -53,6 +53,14 @@
       "charts": []
     },
     {
+      "name": "python-book-lab",
+      "display": "python-book-lab",
+      "eyebrow": "BOOK COMPANION CODE",
+      "motif": "trace",
+      "files": ["labs/how-the-processor-runs-instructions/out/add.txt"],
+      "charts": []
+    },
+    {
       "name": "Post-Mac-Setup",
       "display": "Post-Mac-Setup",
       "eyebrow": "MACOS BOOTSTRAP",
