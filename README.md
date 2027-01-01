@@ -58,9 +58,9 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 ### Latest from the site
 
 <!-- feed:start -->
+- [Objects and Transactions](https://dranirbanchakraborty.com/learn/rtl-design-and-verification/uvm-transactions) · RTL Design and Verification · 1 Jan 2027
 - [Project: A Max-Log-MAP SISO Decoder](https://dranirbanchakraborty.com/learn/error-correction-coding/project-max-log-map-siso) · Error Correction Coding · 26 Dec 2026
 - [Understanding the Problem](https://dranirbanchakraborty.com/learn/programming-in-python/understanding-the-problem) · Programming in Python · 25 Dec 2026
-- [Assertions](https://dranirbanchakraborty.com/learn/rtl-design-and-verification/assertions) · RTL Design and Verification · 25 Dec 2026
 - [Chapter 8: SLH-DSA](https://dranirbanchakraborty.com/learn/post-quantum-cryptography/slh-dsa) · Post-Quantum Cryptography from First Principles · 23 Dec 2026
 - [Clock Generation, Distribution, Reset, and Domain Crossing](https://dranirbanchakraborty.com/learn/hardware-interview-prep/clocking-reset-and-domain-crossing) · The Hardware Interview · 10 Nov 2026
 - [Introduction to Pipelining](https://dranirbanchakraborty.com/learn/computer-architecture/introduction-to-pipelining) · Computer Architecture · 10 Nov 2026
@@ -71,7 +71,7 @@ Free to read on [dranirbanchakraborty.com](https://dranirbanchakraborty.com/). F
 <!-- activity:start -->
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/stats-dark.svg"><img alt="GitHub activity over the last 12 months: contributions, commits, pull requests, issues, repositories and stars." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/stats-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-dark.svg"><img alt="Share of code by language across public repositories: Python 51%, MATLAB 23%, Lua 8%, SystemVerilog 6%, Rust 4%, VHDL 3%, Other 5%." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-dark.svg"><img alt="Share of code by language across public repositories: Python 49%, MATLAB 22%, SystemVerilog 9%, Lua 8%, VHDL 4%, Rust 4%, Other 5%." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/languages-light.svg" width="49%"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/activity-dark.svg"><img alt="Area chart of contributions per week over the last year, with the peak week labelled and streak figures beneath." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/activity-light.svg" width="100%"></picture>
